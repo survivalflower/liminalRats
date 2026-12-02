@@ -1,6 +1,6 @@
-body {
+html, body {
 
 cursor: url("LightbulbMini.png"), default;
-
+background-color: lightblue;
 
 }
