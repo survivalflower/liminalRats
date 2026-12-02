@@ -10,6 +10,7 @@
 
 body {
     font-family: 'typewriter', monospace;
+    background-color: lightblue;
 }
 
 header {
@@ -37,7 +38,7 @@ a:hover {
 
 button {
     font-family: 'typewriter', monospace;
-    background-color: #ffffff;
+    background-color: palevioletred;
     border: solid;
     color: rgb(0, 0, 0);
     padding: 10px 24px;
