@@ -1,7 +1,12 @@
 html, body {
 
 cursor: url("LightbulbMini.png"), default;
-background-color: lightblue;
+background-color: transparent;
 color: darkblue;
+
+background: url(cinnacaneemboidered\.png) right bottom no-repeat , url(cinnamon.png) right top no-repeat, url(penguincinnacaneworker.png) left bottom no-repeat, url(snowflakes\ 2.jpg) left top repeat;
+
+width: 100%;
+height: 100%;
 }
 
