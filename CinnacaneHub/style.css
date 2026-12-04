@@ -2,11 +2,44 @@ html, body {
 
 cursor: url("LightbulbMini.png"), default;
 background-color: transparent;
-color: darkblue;
+color: white;
 
-background: url(cinnacaneemboidered\.png) right bottom no-repeat , url(cinnamon.png) right top no-repeat, url(penguincinnacaneworker.png) left bottom no-repeat, url(snowflakes\ 2.jpg) left top repeat;
+background: url(cinnacaneemboidered\.png) right bottom no-repeat , url(cinnamon.png) right top no-repeat, url(penguincinnacaneworker.png) left bottom no-repeat, url(starsbeveled.png) center repeat, url(snowflakes\ 2.jpg) left top repeat;
 
 width: 100%;
 height: 100%;
 }
 
+mark{
+    background-color: red;
+    color: white;
+}
+
+div{
+margin: auto;
+}
+
+.main{
+background: url(gingerbreadheartstar.png);
+width: 40%;
+height: 10%;
+
+}
+
+.secondmain{
+background: url(christmastreestars.jpg);
+width: 40%;
+height: 5%;
+}
+
+.santalist{
+background: url(reindeerpresentsholly.jpg);
+width: 40%;
+height: 20%;
+}
+
+.winterbreak {
+background: url(flowergiftornament.jpg);
+width: 40%;
+height: 20%;
+}
