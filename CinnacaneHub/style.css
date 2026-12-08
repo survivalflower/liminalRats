@@ -70,6 +70,20 @@ height: 20%;
 
 }
 
+.penguinSpeak {
+font-family: messyFont;
+}
+
+.humanSpeak{
+font-family: normalFont;
+}
+
+.languages {
+    background-color: green;
+width: 40%;
+height: 20%;
+}
+
 @font-face {
     font-family: holidayFont;
     src: url(HOLIDAY.TTF);
@@ -94,3 +108,17 @@ height: 20%;
     font-family: holiday5Font;
     src: url(Holiday5th.ttf);
 }
+
+@font-face {
+    font-family: messyFont;
+    src: url(messydots.TTF);
+}
+
+@font-face {
+    font-family: normalFont;
+    src: url(Normal.ttf);
+}
+
+
+
+
