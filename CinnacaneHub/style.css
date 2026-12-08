@@ -10,6 +10,26 @@ width: 100%;
 height: 100%;
 }
 
+h1 {
+font-family: holidayFont;
+}
+
+h2 {
+    font-family: holiday2Font;
+}
+
+h3 {
+font-family: holiday3Font;
+}
+
+li {
+font-family: holiday4Font;
+}
+
+summary {
+    font-family: holiday5Font;
+}
+
 mark{
     background-color: red;
     color: white;
@@ -22,7 +42,7 @@ margin: auto;
 .main{
 background: url(gingerbreadheartstar.png);
 width: 40%;
-height: 10%;
+height: 15%;
 
 }
 
@@ -47,5 +67,30 @@ height: 20%;
 .animalID {
     background-color: red;
     width: 40%;
-    
+
+}
+
+@font-face {
+    font-family: holidayFont;
+    src: url(HOLIDAY.TTF);
+}
+
+@font-face {
+    font-family: holiday2Font;
+    src: url(HOLIDAY2nd.ttf);
+}
+
+@font-face {
+    font-family: holiday3Font;
+    src: url(holiday3rd.ttf);
+}
+
+@font-face {
+    font-family: holiday4Font;
+    src: url(Holidays\ Handbrush.ttf);
+}
+
+@font-face {
+    font-family: holiday5Font;
+    src: url(Holiday5th.ttf);
 }
